@@ -3,10 +3,15 @@
 
 int main(int argc, char **argv)
 {
-    char name[255];
+    char first[255], last[255];
     printf("введите имя: ");
-    fgets(name, 255, stdin);
-    name[strlen(name)-1] = '\0';
-    printf("привет, %s!\n", name);
+    fgets(first, 255, stdin);
+    first[strlen(first)-1] = '\0';
+    
+    printf("введите фамилию: ");
+    fgets(last, 255, stdin);
+    last[strlen(last)-1] = '\0';
+    
+    printf("привет, %s %s!\n", first, last);
     return 0;
 }
