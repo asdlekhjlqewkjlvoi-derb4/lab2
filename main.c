@@ -13,5 +13,7 @@ int main(int argc, char **argv)
     last[strlen(last)-1] = '\0';
     
     printf("привет, %s %s!\n", first, last);
+    printf("правка от коллаборатора\n");
     return 0;
+
 }
