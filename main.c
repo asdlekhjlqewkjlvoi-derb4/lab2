@@ -12,6 +12,8 @@ int main(int argc, char **argv)
     fgets(last, 255, stdin);
     last[strlen(last)-1] = '\0';
     
-    printf("привет %s %s!\n", first, last);
+    printf("привет, %s %s!\n", first, last);
+    printf("правка от коллаборатора\n");
     return 0;
+
 }
